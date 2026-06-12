@@ -2,7 +2,7 @@
 
 ### Computer Engineering @ Texas A&M
 
-- 🔭 I'm currently working at **Top of House - Financial Services Tech @ Capital One**
+- 🔭 I'm currently interning on the **Top of House - Financial Services Tech Team @ Capital One**
 
 - 🌱 I'm currently learning **SpringBoot and AWS**
 
